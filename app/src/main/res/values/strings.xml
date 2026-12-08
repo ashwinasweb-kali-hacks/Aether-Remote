@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AETHER REMOTE</string>
+    <string name="remote_service_channel">Remote connection</string>
+    <string name="remote_service_title">AETHER REMOTE is active</string>
+    <string name="remote_service_text">Keeping the Bluetooth link alive so the remote works even when the app is in the background.</string>
+</resources>

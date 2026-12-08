@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Liquid-glass "A" sigil -->
+    <path
+        android:pathData="M54,26 L74,74 L64,74 L54,48 L44,74 L34,74 Z"
+        android:fillColor="#5FE3FF"
+        android:fillAlpha="0.92" />
+    <path
+        android:pathData="M44,64 L64,64 L67,72 L41,72 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.55" />
+    <path
+        android:pathData="M54,18 m-30,0 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0"
+        android:strokeColor="#5FE3FF"
+        android:strokeWidth="1.4"
+        android:strokeAlpha="0.45" />
+</vector>
